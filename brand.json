@@ -1,0 +1,14 @@
+{
+  "name": "VietLens: Dịch Web & Truyện Tranh",
+  "shortName": "VietLens",
+  "version": "2.1.0",
+  "description": "Dịch trang web và truyện tranh Trung, Nhật, Anh sang tiếng Việt. Hỗ trợ dịch song ngữ, đọc offline và tinh chỉnh bằng AI.",
+  "englishName": "VietLens: Web & Manga Translator",
+  "englishDescription": "Translate Chinese, Japanese & English web pages and comic images to Vietnamese with bilingual view, offline mode & AI.",
+  "actionTitle": "VietLens: Dịch web & truyện tranh",
+  "author": "CodeToiLam",
+  "repoUrl": "https://github.com/CodeToiLam/vietlens",
+  "pagesBaseUrl": "https://codetoilam.github.io/vietlens",
+  "privacyUrl": "https://codetoilam.github.io/vietlens/PRIVACY",
+  "termsUrl": "https://codetoilam.github.io/vietlens/TERMS"
+}
