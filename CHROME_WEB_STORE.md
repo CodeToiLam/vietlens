@@ -17,7 +17,7 @@
 | **Support URL** | — | `https://github.com/CodeToiLam/vietlens/issues` |
 | **Privacy Policy URL** | Bắt buộc | `https://codetoilam.github.io/vietlens/PRIVACY` |
 | **Terms of Use URL** | Tùy chọn | `https://codetoilam.github.io/vietlens/TERMS` |
-| **Package ZIP** | ≤ 2 GB | `vietlens-chrome-web-store.zip` *(~82 MB)* |
+| **Package ZIP** | ≤ 2 GB | `vietlens-chrome-web-store.zip` *(54.23 MB nén / 82.49 MB gốc)* |
 
 ### Ảnh đồ họa (trong `store-assets/`)
 - **Store icon (128×128 RGBA, lề trong suốt 16px):** `store-assets/icon-128.png`
@@ -129,4 +129,4 @@ Translates web page text and text inside images (comics, webtoons, and product i
 
 ## 6. Ghi chú bản build hiện tại
 - Kiểm tra bản quyền đang **tạm tắt mặc định** (`enableProLicense: false`) để người dùng cài từ Chrome Web Store sử dụng đầy đủ ngay lập tức; AI dùng API Key riêng của người dùng.
-- Gói `.zip` đã loại bỏ `models/yennguyen45/` và `mt/` (~155 MB) để tối ưu dung lượng (~82 MB); nếu chọn mô hình offline neural khi chưa cài bộ weight này, tiện ích tự động chạy bằng bộ từ điển offline tích hợp.
+- Gói `.zip` đã loại bỏ `models/yennguyen45/` và `mt/` (~155 MB) để tối ưu dung lượng (**54.23 MB** nén / **82.49 MB** gốc); nếu chọn mô hình offline neural khi chưa cài bộ weight này, tiện ích tự động chạy bằng bộ từ điển offline tích hợp.
